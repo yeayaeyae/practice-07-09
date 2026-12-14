@@ -11,18 +11,17 @@ if(MSVC)
     add_compile_options(/utf-8)
 endif()
 
-add_library(practice_formats STATIC
-    practice07/textfile.cpp
-    practice08/binaryfile.cpp
-    practice09/studentjson.cpp
-)
+if(NOT DEFINED CMAKE_RUNTIME_OUTPUT_DIRECTORY)
+    set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
+endif()
+
+add_library(practice_formats STATIC)
 target_link_libraries(practice_formats PUBLIC Qt6::Core)
 target_include_directories(practice_formats PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 
-foreach(practice IN ITEMS 07 08 09)
-    qt_add_executable(practice${practice} WIN32 practice${practice}/main.cpp)
-    target_link_libraries(practice${practice} PRIVATE Qt6::Widgets practice_formats)
-endforeach()
+add_subdirectory(practice-07)
+add_subdirectory(practice-08)
+add_subdirectory(practice-09)
 
 include(CTest)
 if(BUILD_TESTING)

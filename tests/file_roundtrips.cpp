@@ -1,6 +1,6 @@
-#include "practice07/textfile.h"
-#include "practice08/binaryfile.h"
-#include "practice09/studentjson.h"
+#include "practice-07/src/textfile.h"
+#include "practice-08/src/binaryfile.h"
+#include "practice-09/src/studentjson.h"
 
 #include <QCoreApplication>
 #include <QDebug>
