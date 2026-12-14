@@ -19,7 +19,7 @@ class TextWindow : public QWidget
 public:
     TextWindow()
     {
-        setWindowTitle(tr("Практическая работа №7 — Текстовые файлы"));
+        setWindowTitle(tr("Практическое занятие №7 — Текстовые потоки и файлы"));
         resize(600, 370);
 
         auto *tabs = new QTabWidget;

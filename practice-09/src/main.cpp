@@ -26,7 +26,7 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
     QWidget window;
-    window.setWindowTitle(QObject::tr("Практическая работа №9 — JSON"));
+    window.setWindowTitle(QObject::tr("Практическое занятие №9 — Форматирование данных (JSON)"));
     window.resize(570, 375);
 
     const QString path = QDir::current().filePath(QStringLiteral("data.json"));

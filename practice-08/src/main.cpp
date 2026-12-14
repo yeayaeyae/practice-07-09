@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
     QWidget window;
-    window.setWindowTitle(QObject::tr("Практическая работа №8 — Бинарные файлы"));
+    window.setWindowTitle(QObject::tr("Практическое занятие №8 — Двоичные потоки"));
     window.resize(560, 230);
 
     const QString path = QDir::current().filePath(QStringLiteral("data.bin"));
